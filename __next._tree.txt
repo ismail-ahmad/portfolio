@@ -6,4 +6,4 @@
 :HL["/ismail-ahmad-website-portfolio/_next/static/media/9a321a2c78eff0b5-s.p.1bkzbscqrt8rl.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/ismail-ahmad-website-portfolio/_next/static/chunks/1k5pbbs3k6f9a.css","style"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"uVPf7ITG3qHGQkWCs8dNf","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"-IuKH60CUQ1jaiBBpOz95","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
