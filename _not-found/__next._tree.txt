@@ -1,4 +1,4 @@
-:HL["/ismail-ahmad-website-portfolio/_next/static/chunks/0zehdq-8bnl4n.css","style"]
+:HL["/portfolio/_next/static/chunks/0zehdq-8bnl4n.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"6VwywNRsZfIF5Ruq6c7dx","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"u9HakdaP4MQdw1D0Qx1mE","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
