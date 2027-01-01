@@ -19,7 +19,6 @@ export default function Header():ReactElement{
         body.classList.add('no-scroll');
         html.classList.add('no-scroll');
 
-
         return(() => {
             body.classList.remove('no-scroll');
             html.classList.remove('no-scroll');
@@ -28,10 +27,17 @@ export default function Header():ReactElement{
         });
     }, [toggle]);
 
+    //header background: transparent at top, glass after 10px scroll
+    const [scrolled, setScrolled] = useState(false);
+    useEffect(() => {
+        const onScroll = () => setScrolled(window.scrollY > 10);
+        onScroll();
+        window.addEventListener('scroll', onScroll, { passive: true });
+        return () => window.removeEventListener('scroll', onScroll);
+    }, []);
 
-    //header code goes here
     return(
-        <section className='header-section'>
+        <section className={`header-section ${scrolled || toggle ? 'scrolled' : ''}`}>
             <div className=' header wrap h-padding'>
                 <Logo href="#top" />
                 <Menu menuOpen={toggle} closeMenuAction={() => {useToggle(false)}} />
