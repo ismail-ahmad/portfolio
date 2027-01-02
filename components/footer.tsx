@@ -10,8 +10,8 @@ import {
 } from './footer-icons';
 
 const LINKS = {
-    github: 'https://github.com/ismailahmad',
-    email: 'mailto:hello@ismailahmad.dev',
+    github: 'https://github.com/ismail-ahmad',
+    email: 'mailto:ismailahmad0505@gmail.com',
 };
 
 const SITEMAP: { href: string; label: string }[] = [
@@ -36,7 +36,6 @@ export default function Footer(): ReactElement {
 
     return (
         <>
-            {/* SVG sprite for footer icons */}
             <svg xmlns="http://www.w3.org/2000/svg" style={{ display: 'none' }} aria-hidden="true">
                 <GithubIconSymbol />
                 <MailIconSymbol />
@@ -96,10 +95,6 @@ export default function Footer(): ReactElement {
                         <span>
                             © {year} Ismail Ahmad · built with Next.js, React
                             &amp; TypeScript
-                        </span>
-                        <span className="kbd-hint">
-                            press <kbd>⌘</kbd>
-                            <kbd>K</kbd> to jump anywhere
                         </span>
                     </div>
                 </div>
