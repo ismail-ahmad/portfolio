@@ -1,5 +1,6 @@
 .experience {}
 
+/* ── kicker / heading ────────────────────────────────────── */
 .kicker {
   display: inline-flex;
   align-items: center;
@@ -26,22 +27,24 @@
   margin-top: 14px;
   font-size: 16.5px;
   line-height: 1.65;
-  max-width: 540px;
+  max-width: 480px;
 }
 
-/* ── FEATURED PROJECTS (dominant) ─────────────────────────── */
+/* ── featured projects ───────────────────────────────────── */
 .featured {
-  margin-top: 48px;
+  margin-top: 46px;
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 22px;
+  gap: 20px;
 }
 
 .projectCard {
   position: relative;
+  display: flex;
+  flex-direction: column;
   border: 1px solid var(--line);
   border-radius: var(--radius-lg);
-  padding: 32px 30px;
+  padding: 28px;
   background: color-mix(in srgb, var(--panel) 72%, transparent);
   overflow: hidden;
   transition: border-color 0.3s, box-shadow 0.3s, transform 0.3s;
@@ -57,41 +60,27 @@
 }
 .projectCard:hover {
   border-color: color-mix(in srgb, var(--pc) 50%, transparent);
-  box-shadow: 0 22px 50px -24px color-mix(in srgb, var(--pc) 45%, transparent);
-  transform: translateY(-4px);
+  box-shadow: 0 20px 46px -24px color-mix(in srgb, var(--pc) 45%, transparent);
+  transform: translateY(-3px);
 }
 
 .projectHead {
   display: flex;
-  align-items: center;
-  gap: 18px;
-  margin-bottom: 20px;
-}
-
-.monogram {
-  flex: none;
-  color: var(--pc);
-}
-.monogram svg { display: block; }
-
-.projectMeta {
-  display: flex;
   flex-direction: column;
   gap: 3px;
-  min-width: 0;
+  margin-bottom: 16px;
 }
 
 .projectCompany {
   font-family: var(--heading-font-family);
   font-weight: 700;
-  font-size: 18px;
+  font-size: 17px;
   color: var(--ink);
-  line-height: 1.2;
   letter-spacing: -0.3px;
 }
 
-.projectRole {
-  font: 500 12px var(--mono);
+.projectMeta {
+  font: 500 11.5px var(--mono);
   color: var(--pc);
   letter-spacing: 0.02em;
 }
@@ -99,33 +88,62 @@
 .projectTitle {
   font-family: var(--heading-font-family);
   font-weight: 700;
-  font-size: clamp(1.4rem, 2.2vw, 1.75rem);
+  font-size: clamp(1.3rem, 2vw, 1.55rem);
   line-height: 1.2;
-  letter-spacing: -0.5px;
+  letter-spacing: -0.4px;
   color: var(--ink);
-  margin: 0 0 14px;
+  margin: 0 0 10px;
 }
 
 .projectDesc {
-  font-size: 15px;
-  line-height: 1.65;
+  font-size: 14.5px;
+  line-height: 1.6;
   color: var(--muted);
-  margin: 0 0 20px;
+  margin: 0 0 16px;
 }
 
+/* ── client pills (Zyrous) ───────────────────────────────── */
+.clients {
+  margin-bottom: 18px;
+}
+.clientsLabel {
+  display: block;
+  font: 600 10.5px var(--mono);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted2);
+  margin-bottom: 10px;
+}
+.clientPills {
+  display: flex;
+  flex-flow: row wrap;
+  gap: 8px;
+  list-style: none;
+}
+.clientPill {
+  font: 600 12.5px var(--mono);
+  color: var(--ink);
+  background: color-mix(in srgb, var(--pc) 12%, transparent);
+  border: 1px solid color-mix(in srgb, var(--pc) 40%, transparent);
+  border-radius: 999px;
+  padding: 7px 14px;
+  white-space: nowrap;
+}
+
+/* ── outcomes ────────────────────────────────────────────── */
 .outcomes {
   list-style: none;
   display: flex;
   flex-direction: column;
-  gap: 10px;
-  margin: 0 0 22px;
-  padding-top: 18px;
+  gap: 8px;
+  margin: 0 0 18px;
+  padding-top: 14px;
   border-top: 1px dashed var(--line);
 }
 .outcomes li {
   position: relative;
-  padding-left: 22px;
-  font-size: 14px;
+  padding-left: 20px;
+  font-size: 13.5px;
   line-height: 1.55;
   color: var(--soft);
   font-weight: 500;
@@ -135,16 +153,18 @@
   position: absolute;
   left: 0;
   top: 8px;
-  width: 12px;
+  width: 11px;
   height: 4px;
   border-radius: 2px;
   background: linear-gradient(90deg, var(--pc), var(--pc2));
 }
 
+/* ── tags ────────────────────────────────────────────────── */
 .tags {
   display: flex;
   flex-flow: row wrap;
   gap: 8px;
+  margin-top: auto;
 }
 .tag {
   font: 500 11.5px var(--mono);
@@ -156,31 +176,25 @@
   white-space: nowrap;
 }
 
-/* ── OTHER EXPERIENCE (compact) ───────────────────────────── */
+/* ── other experience ────────────────────────────────────── */
 .historyWrap {
-  margin-top: 72px;
+  margin-top: 56px;
 }
 
 .historyTitle {
   font-family: var(--heading-font-family);
   font-weight: 700;
-  font-size: 22px;
+  font-size: 20px;
   color: var(--ink);
-  margin: 0 0 24px;
+  margin: 0 0 20px;
   letter-spacing: -0.3px;
-}
-
-.timeline {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 18px;
 }
 
 .card {
   position: relative;
   border: 1px solid var(--line);
   border-radius: var(--radius);
-  padding: 22px 24px;
+  padding: 24px 26px;
   background: color-mix(in srgb, var(--panel) 60%, transparent);
   transition: border-color 0.3s, box-shadow 0.3s, transform 0.3s;
 }
@@ -207,7 +221,6 @@
   align-items: center;
   gap: 10px;
   margin-bottom: 8px;
-  flex-wrap: wrap;
 }
 
 .dot {
@@ -222,18 +235,6 @@
 .period {
   font: 500 12px var(--mono);
   color: var(--muted2);
-  letter-spacing: 0.02em;
-}
-
-.badge {
-  font: 500 10.5px var(--mono);
-  color: var(--jc);
-  background: color-mix(in srgb, var(--jc) 12%, transparent);
-  border: 1px solid color-mix(in srgb, var(--jc) 30%, transparent);
-  border-radius: 6px;
-  padding: 2px 8px;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
 }
 
 .company {
@@ -255,10 +256,10 @@
 
 .bullets {
   list-style: none;
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-  margin: 0 0 14px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 28px;
+  margin: 0 0 16px;
 }
 .bullets li {
   position: relative;
@@ -277,38 +278,31 @@
   opacity: 0.8;
 }
 
-/* ── TABLET (≤1080px) ─────────────────────────────────────── */
+/* ── TABLET (≤1080px) ────────────────────────────────────── */
 @media (max-width: 1080px) {
   .featured {
     grid-template-columns: 1fr;
-    gap: 18px;
+    gap: 16px;
   }
-  .timeline {
+}
+
+/* ── MOBILE (≤720px) ─────────────────────────────────────── */
+@media (max-width: 720px) {
+  .projectCard {
+    padding: 22px 20px;
+  }
+  .projectTitle {
+    font-size: 1.25rem;
+  }
+  .card {
+    padding: 20px 18px;
+  }
+  .bullets {
     grid-template-columns: 1fr;
   }
 }
 
-/* ── MOBILE (≤720px) ──────────────────────────────────────── */
-@media (max-width: 720px) {
-  .projectCard {
-    padding: 24px 20px;
-  }
-  .projectHead {
-    gap: 14px;
-  }
-  .monogram svg {
-    width: 56px;
-    height: 56px;
-  }
-  .projectTitle {
-    font-size: 1.3rem;
-  }
-  .card {
-    padding: 18px 18px;
-  }
-}
-
-/* ── reduced motion ───────────────────────────────────────── */
+/* ── reduced motion ──────────────────────────────────────── */
 @media (prefers-reduced-motion: reduce) {
   .projectCard,
   .card {
