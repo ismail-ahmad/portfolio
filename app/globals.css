@@ -559,3 +559,177 @@ main {
 /* desktop only styles */
 
 @media screen and (min-width:1125px) {}
+
+/* ── Hero (top.tsx) styles ─────────────────────── */
+.hero .hero-inner{
+  display: flex;
+  flex-flow: column nowrap;
+  align-items: flex-start;
+  justify-content: center;
+  max-width: 820px;
+}
+.hero-eyebrow{
+  font-family: var(--mono);
+  font-size: var(--hero-eyebrow-font-size);
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--teal);
+  margin-bottom: 18px;
+}
+.hero-heading{
+  font-size: var(--hero-heading-font-size);
+  line-height: 1.04;
+  letter-spacing: -.02em;
+  color: var(--heading-color);
+  display: flex;
+  flex-flow: column nowrap;
+}
+.hero-heading-sub{
+  font-size: clamp(13px, 1.6vw, 18px);
+  font-weight: 500;
+  letter-spacing: .22em;
+  text-transform: uppercase;
+  color: var(--indigo);
+  margin-top: 14px;
+}
+.hero-description{
+  font-size: var(--hero-text-font-size);
+  color: var(--soft);
+  line-height: 1.7;
+  margin-top: 22px;
+  max-width: 640px;
+}
+
+/* CTA buttons */
+.cta{
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: var(--cta-backgroundcolor);
+  color: var(--cta-color);
+  font-family: var(--text-font-family);
+  font-weight: var(--cta-font-weight);
+  font-size: var(--cta-font-size);
+  padding: var(--cta-padding);
+  border: var(--cta-border);
+  border-radius: var(--cta-border-radious);
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color var(--transition), box-shadow var(--transition), transform var(--transition);
+}
+.cta:hover{
+  background-color: var(--cta-backgroundcolor-hover);
+  box-shadow: var(--cta-boxshadow-hover);
+  transform: var(--cta-transform);
+}
+.cta2{
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: var(--cta2-backgroundcolor);
+  color: var(--cta2-color);
+  font-family: var(--text-font-family);
+  font-weight: var(--cta-font-weight);
+  font-size: var(--cta-font-size);
+  padding: var(--cta-padding);
+  border: 1px solid transparent;
+  border-radius: var(--cta-border-radious);
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color var(--transition), box-shadow var(--transition), transform var(--transition);
+}
+.cta2:hover{
+  background-color: var(--cta2-backgroundcolor-hover);
+  transform: var(--cta-transform);
+}
+.hero-cta-container{
+  display: flex;
+  flex-flow: row wrap;
+  align-items: center;
+  gap: 16px;
+  margin-top: 32px;
+}
+
+/* Secondary button row */
+.hero-buttons{
+  display: flex;
+  flex-flow: row wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 20px;
+}
+.hero-button-primary{
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: var(--cta-backgroundcolor);
+  color: var(--cta-color);
+  font-weight: var(--cta-font-weight);
+  font-size: var(--cta-font-size);
+  padding: 10px 18px;
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+  transition: background-color var(--transition), box-shadow var(--transition), transform var(--transition);
+}
+.hero-button-primary:hover{
+  background-color: var(--cta-backgroundcolor-hover);
+  box-shadow: var(--cta-boxshadow-hover);
+  transform: var(--cta-transform);
+}
+.hero-button{
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: transparent;
+  color: var(--herobutton2-color);
+  font-size: 13.5px;
+  font-weight: 500;
+  padding: 10px 16px;
+  border: 1px solid var(--herobutton2-bordercolor);
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+  transition: color var(--transition), border-color var(--transition), transform var(--transition);
+}
+.hero-button:hover{
+  color: var(--herobutton2-color-hover);
+  border-color: var(--herobutton2-bordercolor-hover);
+  transform: var(--cta-transform);
+}
+
+/* Status chips */
+.hero-chips{
+  display: flex;
+  flex-flow: row wrap;
+  align-items: center;
+  gap: 10px;
+  list-style-type: none;
+  margin-top: 34px;
+}
+.hero-chip{
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12.5px;
+  color: var(--muted);
+  background-color: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 7px 14px;
+  white-space: nowrap;
+}
+
+@media (max-width: 768px){
+  .hero-cta-container{
+    width: 100%;
+  }
+  .hero-cta-container .cta,
+  .hero-cta-container .cta2{
+    flex: 1 1 auto;
+    justify-content: center;
+  }
+  .hero-buttons .hero-button,
+  .hero-buttons .hero-button-primary{
+    padding: 9px 14px;
+    font-size: 13px;
+  }
+}
