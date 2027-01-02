@@ -560,7 +560,11 @@ main {
 
 /* desktop only styles */
 
-@media screen and (min-width:1125px) {}
+@media screen and (min-width:1125px) {
+  .top{
+    min-height: 85vh;
+  }
+}
 
 /* ── Hero (top.tsx) styles ─────────────────────── */
 .hero .hero-inner{

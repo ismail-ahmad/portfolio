@@ -8,9 +8,9 @@ const PROFILE = {
         "I build pixel-perfect, responsive interfaces in TypeScript — React, Next.js, React Native — accessible, performant, and built from reusable components.",
     links: {
         work: "#experience",
-        github: "https://github.com/ismailahmad",
-        linkedin: "https://www.linkedin.com/in/ismailahmad/",
-        email: "mailto:hello@ismailahmad.dev",
+        github: "https://github.com/ismail-ahmad",
+        linkedin: "https://www.linkedin.com/in/ismail-ahmad-khan/",
+        email: "ismailahmad0505@gmail.com",
     },
 };
 
@@ -37,19 +37,11 @@ export default function Top(): ReactElement {
     return (
         <Section id="top" className="top hero">
             <div className="hero-inner">
-                {/* Eyebrow */}
-                <p className="hero-eyebrow">{PROFILE.role}</p>
-
-                {/* Heading */}
                 <h1 className="hero-heading">
                     {PROFILE.name}
                     <span className="hero-heading-sub">FRONT-END ENGINEER · WEB &amp; MOBILE</span>
                 </h1>
-
-                {/* Description */}
                 <p className="hero-description">{PROFILE.description}</p>
-
-                {/* Primary CTAs */}
                 <div className="hero-cta-container">
                     <a className="cta hero-cta" href={PROFILE.links.work}>
                         See my work <span aria-hidden="true">→</span>
@@ -58,12 +50,7 @@ export default function Top(): ReactElement {
                         Get in touch
                     </a>
                 </div>
-
-                {/* Social buttons */}
                 <div className="hero-buttons">
-                    <a className="hero-button-primary" href={PROFILE.links.work}>
-                        See my work <span aria-hidden="true">→</span>
-                    </a>
                     <a className="hero-button" href={PROFILE.links.github} target="_blank" rel="noopener noreferrer">
                         <GithubIcon /> GitHub
                     </a>
@@ -74,8 +61,6 @@ export default function Top(): ReactElement {
                         <MailIcon /> Email
                     </a>
                 </div>
-
-                {/* Status chips */}
                 <ul className="hero-chips" aria-label="Availability and location">
                     <li className="hero-chip">🟢 Open to opportunities</li>
                     <li className="hero-chip">📍 Kuala Lumpur, MY</li>
