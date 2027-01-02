@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist, Geist_Mono, Space_Grotesk } from "next/font/google";
 import "@/app/globals.css";
 import Header from '@/components/header';
 import Footer from '@/components/footer';
@@ -10,6 +10,10 @@ const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
 });
+ const spaceGrotesk = Space_Grotesk({
+  variable: "--spacegrotesk",
+  subsets: ["latin"]
+ });
 
 const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
@@ -28,7 +32,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      className={`${geistSans.variable} ${geistMono.variable} ${spaceGrotesk.variable}`}
     >
       <body>
         <SiteBackground />

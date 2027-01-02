@@ -34,8 +34,8 @@
   
   /* FONTS BELOW */
   --display: var(--spacegrotesk), system-ui, sans-serif;
-  --text-font-family: var(--inter), system-ui, sans-serif;
-  --mono: var(--spacemono, ui-monospace, monospace);
+  --text-font-family: var(--font-geist-sans), system-ui, sans-serif;
+  --mono: var(--font-geist-mono, ui-monospace, monospace);
 
   --radius-sm: 8px;
   --radius: 14px;
@@ -223,22 +223,11 @@ body[data-section='stack'] {
   --b3: #4d7cfe;
 }
 
-body[data-section='work'] {
-  --b1: #ff3d8b;
-  --b2: #4d7cfe;
-  --b3: #ffb020;
-}
 
 body[data-section='experience'] {
   --b1: #ffb020;
   --b2: #ff3d8b;
   --b3: #4d7cfe;
-}
-
-body[data-section='words'] {
-  --b1: #2fd4ff;
-  --b2: #4d7cfe;
-  --b3: #ff3d8b;
 }
 
 body[data-section='contact'] {
@@ -398,6 +387,7 @@ main {
   text-decoration: none;
   color: var(--menu-color);
   font-size: var(--menulink-font-size);
+  font-family: var(--text-font-family);
 }
 .menu-link a:hover{
   color: var(--menunonactivelink-color-hover);

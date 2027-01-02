@@ -1,5 +1,3 @@
-// components/background/section-spy.tsx
-
 'use client';
 
 import { useEffect } from 'react';
@@ -8,9 +6,7 @@ const SECTION_IDS = [
   'top',
   'about',
   'stack',
-  'work',
   'experience',
-  'words',
   'contact',
 ];
 

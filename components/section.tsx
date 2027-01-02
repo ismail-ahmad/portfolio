@@ -10,7 +10,7 @@ interface SectionProps {
 export default function Section({ children, id, className }: SectionProps) {
   return (
     <section id={id} className={`wrap h-padding ${className ?? ''}`}>
-      <div className="v-padding">
+      <div className="v-padding main">
         {children}
       </div>
     </section>
