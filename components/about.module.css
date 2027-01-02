@@ -1,0 +1,71 @@
+.about {}
+
+.kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font: 600 12px var(--mono);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--sec, var(--blue));
+  margin-bottom: 18px;
+}
+.kicker i { font-style: normal; opacity: 0.7; }
+
+.heading {
+  font-family: var(--heading-font-family);
+  font-weight: var(--h1-font-weight);
+  color: var(--ink);
+  font-size: clamp(2.2rem, 4.4vw, 3.3rem);
+  line-height: 1.08;
+  margin: 0;
+}
+
+.lead {
+  color: var(--muted);
+  margin-top: 18px;
+  font-size: 16.5px;
+  line-height: 1.65;
+  max-width: 620px;
+}
+.lead strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.differentiator {
+  border-left: 2px solid var(--emerald);
+  padding-left: 16px;
+  margin-top: 24px;
+}
+
+.chips {
+  display: flex;
+  flex-flow: row wrap;
+  gap: 10px;
+  list-style: none;
+  margin-top: 30px;
+}
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font: 500 12.5px var(--mono);
+  color: var(--muted);
+  background: color-mix(in srgb, var(--panel) 78%, transparent);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 8px 15px;
+  white-space: nowrap;
+  transition: color 0.2s, border-color 0.2s, transform 0.2s;
+}
+.chip:hover {
+  color: var(--ink);
+  border-color: var(--blue);
+  transform: translateY(-2px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .chip { transition: none; }
+  .chip:hover { transform: none; }
+}

@@ -29,7 +29,7 @@ export default function Contact(): ReactElement {
                 <div className="contact-left">
                     {/* Kicker */}
                     <span className="sec-kicker" style={{ ['--sec' as string]: 'var(--rose)' }}>
-                        <i>06</i>{'// contact'}
+                        <i>04</i>{'// contact'}
                     </span>
                     <h2 className="contact-heading">
                         Let&apos;s build <span className="grad">something</span> together

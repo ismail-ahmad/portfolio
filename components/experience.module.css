@@ -1,0 +1,321 @@
+.experience {}
+
+.kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font: 600 12px var(--mono);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--amber);
+  margin-bottom: 18px;
+}
+.kicker i { font-style: normal; opacity: 0.7; }
+
+.heading {
+  font-family: var(--heading-font-family);
+  font-weight: var(--h1-font-weight);
+  color: var(--ink);
+  font-size: clamp(2.2rem, 4.4vw, 3.3rem);
+  line-height: 1.08;
+  margin: 0;
+}
+
+.lede {
+  color: var(--muted);
+  margin-top: 14px;
+  font-size: 16.5px;
+  line-height: 1.65;
+  max-width: 540px;
+}
+
+/* ── FEATURED PROJECTS (dominant) ─────────────────────────── */
+.featured {
+  margin-top: 48px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+
+.projectCard {
+  position: relative;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: 32px 30px;
+  background: color-mix(in srgb, var(--panel) 72%, transparent);
+  overflow: hidden;
+  transition: border-color 0.3s, box-shadow 0.3s, transform 0.3s;
+}
+.projectCard::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--pc), var(--pc2));
+}
+.projectCard:hover {
+  border-color: color-mix(in srgb, var(--pc) 50%, transparent);
+  box-shadow: 0 22px 50px -24px color-mix(in srgb, var(--pc) 45%, transparent);
+  transform: translateY(-4px);
+}
+
+.projectHead {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 20px;
+}
+
+.monogram {
+  flex: none;
+  color: var(--pc);
+}
+.monogram svg { display: block; }
+
+.projectMeta {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.projectCompany {
+  font-family: var(--heading-font-family);
+  font-weight: 700;
+  font-size: 18px;
+  color: var(--ink);
+  line-height: 1.2;
+  letter-spacing: -0.3px;
+}
+
+.projectRole {
+  font: 500 12px var(--mono);
+  color: var(--pc);
+  letter-spacing: 0.02em;
+}
+
+.projectTitle {
+  font-family: var(--heading-font-family);
+  font-weight: 700;
+  font-size: clamp(1.4rem, 2.2vw, 1.75rem);
+  line-height: 1.2;
+  letter-spacing: -0.5px;
+  color: var(--ink);
+  margin: 0 0 14px;
+}
+
+.projectDesc {
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--muted);
+  margin: 0 0 20px;
+}
+
+.outcomes {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0 0 22px;
+  padding-top: 18px;
+  border-top: 1px dashed var(--line);
+}
+.outcomes li {
+  position: relative;
+  padding-left: 22px;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--soft);
+  font-weight: 500;
+}
+.outcomes li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 8px;
+  width: 12px;
+  height: 4px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, var(--pc), var(--pc2));
+}
+
+.tags {
+  display: flex;
+  flex-flow: row wrap;
+  gap: 8px;
+}
+.tag {
+  font: 500 11.5px var(--mono);
+  color: var(--muted);
+  background: color-mix(in srgb, var(--panel2) 80%, transparent);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 5px 11px;
+  white-space: nowrap;
+}
+
+/* ── OTHER EXPERIENCE (compact) ───────────────────────────── */
+.historyWrap {
+  margin-top: 72px;
+}
+
+.historyTitle {
+  font-family: var(--heading-font-family);
+  font-weight: 700;
+  font-size: 22px;
+  color: var(--ink);
+  margin: 0 0 24px;
+  letter-spacing: -0.3px;
+}
+
+.timeline {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.card {
+  position: relative;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 22px 24px;
+  background: color-mix(in srgb, var(--panel) 60%, transparent);
+  transition: border-color 0.3s, box-shadow 0.3s, transform 0.3s;
+}
+.card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 3px;
+  height: 100%;
+  border-radius: 3px 0 0 3px;
+  background: linear-gradient(180deg, var(--jc), color-mix(in srgb, var(--jc) 20%, transparent));
+}
+.card:hover {
+  border-color: color-mix(in srgb, var(--jc) 40%, transparent);
+  box-shadow: 0 14px 36px -18px color-mix(in srgb, var(--jc) 35%, transparent);
+  transform: translateY(-3px);
+}
+
+.cardHead { margin-bottom: 14px; }
+
+.meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+  flex-wrap: wrap;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--jc);
+  box-shadow: 0 0 10px color-mix(in srgb, var(--jc) 60%, transparent);
+  flex: none;
+}
+
+.period {
+  font: 500 12px var(--mono);
+  color: var(--muted2);
+  letter-spacing: 0.02em;
+}
+
+.badge {
+  font: 500 10.5px var(--mono);
+  color: var(--jc);
+  background: color-mix(in srgb, var(--jc) 12%, transparent);
+  border: 1px solid color-mix(in srgb, var(--jc) 30%, transparent);
+  border-radius: 6px;
+  padding: 2px 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.company {
+  font-family: var(--heading-font-family);
+  font-weight: 700;
+  font-size: 18px;
+  color: var(--ink);
+  line-height: 1.2;
+  margin: 0 0 3px;
+  letter-spacing: -0.3px;
+}
+
+.role {
+  font-size: 13.5px;
+  color: var(--muted);
+  margin: 0;
+  font-weight: 500;
+}
+
+.bullets {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 0 0 14px;
+}
+.bullets li {
+  position: relative;
+  padding-left: 16px;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--soft);
+}
+.bullets li::before {
+  content: "▸";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--jc);
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+/* ── TABLET (≤1080px) ─────────────────────────────────────── */
+@media (max-width: 1080px) {
+  .featured {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  .timeline {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ── MOBILE (≤720px) ──────────────────────────────────────── */
+@media (max-width: 720px) {
+  .projectCard {
+    padding: 24px 20px;
+  }
+  .projectHead {
+    gap: 14px;
+  }
+  .monogram svg {
+    width: 56px;
+    height: 56px;
+  }
+  .projectTitle {
+    font-size: 1.3rem;
+  }
+  .card {
+    padding: 18px 18px;
+  }
+}
+
+/* ── reduced motion ───────────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  .projectCard,
+  .card {
+    transition: none;
+  }
+  .projectCard:hover,
+  .card:hover {
+    transform: none;
+  }
+}
