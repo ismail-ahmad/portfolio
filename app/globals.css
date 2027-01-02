@@ -853,3 +853,95 @@ main {
   .foot-grid{grid-template-columns:1fr;gap:34px}
   .to-top{right:18px;bottom:18px}
 }
+
+
+/* ═══ CONTACT ═════════════════════════════════════════════════════════ */
+.contact .sec-kicker{display:inline-flex;align-items:center;gap:8px;font:600 12px var(--mono);
+  letter-spacing:.12em;text-transform:uppercase;color:var(--sec,var(--indigo));margin-bottom:18px}
+.contact .sec-kicker i{font-style:normal;opacity:.7}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.contact-left h2,.contact-heading{font-family:var(--heading-font-family);font-weight:var(--h1-font-weight);
+  color:var(--ink);font-size:clamp(2.2rem,4.4vw,3.3rem);line-height:1.08;margin:0}
+.contact-lead{color:var(--muted);margin-top:18px;font-size:16.5px;line-height:1.65;max-width:460px}
+.grad{background:linear-gradient(90deg,var(--indigo),var(--rose));-webkit-background-clip:text;
+  background-clip:text;color:transparent}
+.email-row{display:flex;align-items:center;gap:12px;margin-top:30px;border:1px solid var(--line);
+  border-radius:13px;padding:14px 16px;background:color-mix(in srgb,var(--panel) 78%,transparent);max-width:460px}
+.email-row .ic{width:18px;height:18px;color:var(--rose);flex:none}
+.email-addr{font:500 14.5px var(--mono);flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--soft)}
+
+/* icon buttons (copy email + socials) */
+.icon-btn{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;flex:none;
+  border:1px solid var(--border);border-radius:11px;background:var(--panel);color:var(--muted);
+  cursor:pointer;text-decoration:none;transition:color .2s,border-color .2s,transform .2s}
+.icon-btn:hover{color:var(--indigo);border-color:var(--indigo);transform:translateY(-2px)}
+.icon-btn .ic{width:17px;height:17px}
+.icon-btn .ic-sm{width:15px;height:15px}
+
+.contact-socials{display:flex;gap:12px;margin-top:22px;flex-wrap:wrap}
+.avail-note{margin-top:30px;font:500 12.5px var(--mono);color:var(--muted2);display:flex;align-items:center;gap:10px}
+.avail-note b{color:var(--emerald);font-weight:500}
+.pill-dot{width:8px;height:8px;border-radius:50%;background:var(--emerald);position:relative;flex:none}
+.pill-dot::after{content:"";position:absolute;inset:-4px;border-radius:50%;
+  background:color-mix(in srgb,var(--emerald) 35%,transparent);animation:pulse-dot 1.8s ease infinite}
+@keyframes pulse-dot{0%{transform:scale(.6);opacity:1}70%{transform:scale(1.4);opacity:0}100%{opacity:0}}
+
+/* form card */
+.form-card{border:1px solid var(--line);border-radius:20px;background:color-mix(in srgb,var(--panel) 86%,transparent);
+  padding:32px;position:relative;overflow:hidden;box-shadow:0 24px 60px -30px rgba(0,0,0,.6)}
+.form-card::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;
+  background:linear-gradient(90deg,var(--indigo),var(--rose),var(--amber))}
+.form-card.shake{animation:shake .45s}
+@keyframes shake{0%,100%{transform:translateX(0)}20%{transform:translateX(-8px)}40%{transform:translateX(8px)}60%{transform:translateX(-5px)}80%{transform:translateX(5px)}}
+.f-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.f-group{margin-bottom:18px}
+.f-group label{display:block;font:600 12.5px var(--text-font-family);margin-bottom:7px;color:var(--ink)}
+.f-group label small{color:var(--muted2);font-weight:500}
+.f-in{width:100%;background:var(--bg0);border:1px solid var(--border);border-radius:11px;padding:12px 14px;
+  font-size:14.5px;font-family:var(--text-font-family);color:var(--ink);transition:border-color .25s,box-shadow .25s}
+.f-in::placeholder{color:var(--muted2)}
+.f-in:focus{outline:none;border-color:var(--indigo);box-shadow:0 0 0 3px color-mix(in srgb,var(--indigo) 18%,transparent)}
+.f-in.invalid{border-color:var(--rose);box-shadow:0 0 0 3px color-mix(in srgb,var(--rose) 15%,transparent)}
+textarea.f-in{resize:vertical;min-height:120px}
+.select-wrap{position:relative}
+.select-wrap select{appearance:none;-webkit-appearance:none;padding-right:38px;cursor:pointer}
+.select-wrap .ic{position:absolute;right:12px;top:50%;transform:translateY(-50%);width:16px;height:16px;
+  color:var(--muted2);pointer-events:none}
+.f-err{display:none;font:500 11.5px var(--mono);color:var(--rose);margin-top:6px}
+.f-err.show{display:flex;align-items:center;gap:6px}
+.f-err .ic{width:13px;height:13px;flex:none}
+.msg-meta{display:flex;justify-content:space-between;margin-top:6px;font:500 11px var(--mono);color:var(--muted2)}
+.msg-meta .ok{color:var(--emerald)}
+
+/* buttons inside contact */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:none;cursor:pointer;
+  font:600 14px var(--text-font-family);border-radius:var(--cta-border-radious,11px);padding:12px 20px;
+  text-decoration:none;transition:background-color .2s,transform .2s,box-shadow .2s}
+.btn-primary{background-color:var(--cta-backgroundcolor);color:var(--cta-color)}
+.btn-primary:hover{background-color:var(--cta-backgroundcolor-hover);transform:translateY(-1px)}
+.btn-ghost{background:transparent;color:var(--muted);border:1px solid var(--border)}
+.btn-ghost:hover{color:var(--ink);border-color:var(--muted)}
+.btn-sm{padding:9px 16px;font-size:13px}
+.submit-btn{width:100%;margin-top:6px}
+.submit-btn .spin{width:16px;height:16px;border:2px solid rgba(255,255,255,.35);border-top-color:#fff;
+  border-radius:50%;animation:spin .7s linear infinite;display:none}
+.submit-btn.loading .spin{display:block}
+.submit-btn.loading .send-ic,.submit-btn.loading .send-tx{display:none}
+@keyframes spin{to{transform:rotate(360deg)}}
+.form-note{margin-top:14px;font:500 11px var(--mono);color:var(--muted2);text-align:center}
+
+/* success state */
+.form-success{text-align:center;padding:26px 6px;animation:popIn .5s cubic-bezier(.2,.8,.3,1) both}
+@keyframes popIn{from{opacity:0;transform:scale(.94) translateY(8px)}to{opacity:1;transform:none}}
+.succ-ring{width:76px;height:76px;margin:0 auto 20px;display:block}
+.succ-ring circle{stroke:var(--emerald);stroke-width:2;fill:color-mix(in srgb,var(--emerald) 10%,transparent);
+  stroke-dasharray:230;stroke-dashoffset:230;animation:draw 1s ease forwards}
+.succ-ring path{stroke:var(--emerald);stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round;
+  stroke-dasharray:40;stroke-dashoffset:40;animation:draw .5s ease .55s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.form-success h3{font-family:var(--heading-font-family);font-size:22px;margin:0 0 10px;color:var(--ink)}
+.form-success p{color:var(--muted);font-size:14.5px;max-width:340px;margin:0 auto 22px;line-height:1.6}
+.succ-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+
+@media (max-width:1080px){.contact-grid{grid-template-columns:1fr;gap:52px}}
+@media (max-width:720px){.f-row{grid-template-columns:1fr}.form-card{padding:24px}}
