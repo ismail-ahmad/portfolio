@@ -122,7 +122,6 @@ body{
   font-family: var(--text-font-family);
   line-height: 1.65;
   outline: none;
-  height: 100vh;
 }
 
 .input, .select, .textarea{
@@ -159,9 +158,8 @@ body{
   margin: 0 auto;
 }
 
-.header-section{position:sticky;top:0;left:0;right:0;z-index:100;height:var(--nav-h,68px);
-border-bottom:1px solid transparent;transition: background .35s,border-color .35s,box-shadow .35s}
-.header-section.scrolled{background:var(--nav-bg,rgba(8,12,24,.72));
+.header-section{position:sticky;top:0;left:0;right:0;z-index:100;height:var(--nav-h,68px);}
+.header-section.scrolled{
 -webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);
 border-color:var(--line,rgba(150,165,205,.15));box-shadow:0 12px 40px -20px rgba(0,0,0,.5)}
 
@@ -414,9 +412,7 @@ main {
   min-height: 80vh;
   overflow-x: hidden;
 }
-.home-hero-section{
-  height: 100%;
-}
+
 
 .home-hero-stat-container{
   display: flex;

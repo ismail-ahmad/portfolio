@@ -13,10 +13,10 @@ export default function Menu({menuOpen, closeMenuAction}: {menuOpen:boolean; clo
     return(
         <div className={`menu ${menuOpen ? 'menu-open' : ''}`}>
             <ul className='menu-list'>
-                <li className='menu-link'><Link href='/' onClick={closeMenuAction} className={isactive('/')}>Home</Link></li>
-                <li className='menu-link'><Link href='/services' onClick={closeMenuAction} className={isactive('/services')}>Tech Stack</Link></li>
-                <li className='menu-link'><Link href='/contact' onClick={closeMenuAction} className={isactive('/contact')}>Experience</Link></li>
-                <li className='menu-link'><Link href='/about' onClick={closeMenuAction} className={isactive('/about')}>Contact</Link></li>
+                <li className='menu-link'><Link href='#about' onClick={closeMenuAction} className={isactive('/about')}>About</Link></li>
+                <li className='menu-link'><Link href='#stack' onClick={closeMenuAction} className={isactive('/stack')}>Tech Stack</Link></li>
+                <li className='menu-link'><Link href='#experience' onClick={closeMenuAction} className={isactive('/experience')}>Experience</Link></li>
+                <li className='menu-link'><Link href='#contact' onClick={closeMenuAction} className={isactive('/contact')}>Contact</Link></li>
             </ul>
         </div>
     );
