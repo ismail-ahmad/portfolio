@@ -7,6 +7,11 @@ import {
     MailIconSymbol,
     DownloadIconSymbol,
     ArrowUpIconSymbol,
+    CopyIconSymbol,
+    CheckIconSymbol,
+    XIconSymbol,
+    ChevronDownIconSymbol,
+    SendIconSymbol,
 } from './footer-icons';
 
 const LINKS = {
@@ -42,6 +47,11 @@ export default function Footer(): ReactElement {
                 <MailIconSymbol />
                 <DownloadIconSymbol />
                 <ArrowUpIconSymbol />
+                <CopyIconSymbol />
+                <CheckIconSymbol />
+                <XIconSymbol />
+                <ChevronDownIconSymbol />
+                <SendIconSymbol />
             </svg>
 
             <footer className="site-footer">
