@@ -765,3 +765,91 @@ main {
     font-size: 13px;
   }
 }
+
+
+/* ═══ FOOTER ═══════════════════════════════════════════════════════════ */
+.site-footer{
+  border-top:1px solid var(--line);
+  padding:64px 0 34px;
+  position:relative;
+  z-index:1;
+  margin-top:48px;
+  background:color-mix(in srgb,var(--panel2) 40%,transparent);
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:48px;margin-bottom:48px}
+.foot-brand p{color:var(--muted);font-size:14px;margin-top:14px;max-width:320px;line-height:1.65}
+.foot-col h4{
+  font:600 12px var(--mono);
+  color:var(--muted2);
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  margin-bottom:16px;
+}
+.foot-col ul{list-style:none;display:flex;flex-direction:column;gap:10px}
+.foot-col a,.foot-col button{
+  font-size:14px;
+  color:var(--footer-link-color);
+  background:none;
+  border:none;
+  cursor:pointer;
+  font-family:inherit;
+  transition:color .2s;
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding:0;
+  text-decoration:none;
+}
+.foot-col a:hover,.foot-col button:hover{color:var(--indigo)}
+.foot-col .ic,
+.to-top .ic{width:15px;height:15px;flex:none}
+.foot-bottom{
+  border-top:1px solid var(--line);
+  padding-top:24px;
+  display:flex;
+  justify-content:space-between;
+  gap:16px;
+  flex-wrap:wrap;
+  font:500 12px var(--mono);
+  color:var(--muted2);
+}
+.foot-bottom .kbd-hint{display:inline-flex;align-items:center;gap:7px}
+.foot-bottom kbd{
+  border:1px solid var(--border);
+  border-radius:5px;
+  padding:1px 6px;
+  font:600 11px var(--mono);
+  color:var(--muted);
+  background:var(--panel);
+}
+
+/* back-to-top */
+.to-top{
+  position:fixed;
+  right:26px;
+  bottom:26px;
+  z-index:90;
+  width:46px;
+  height:46px;
+  border:none;
+  border-radius:13px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  cursor:pointer;
+  color:var(--white);
+  background:linear-gradient(135deg,var(--indigo-f),var(--cta2-backgroundcolor));
+  box-shadow:0 14px 34px -12px rgba(79,70,229,.6);
+  opacity:0;
+  visibility:hidden;
+  transform:translateY(14px);
+  transition:all .35s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:none}
+.to-top:hover{transform:translateY(-3px)}
+.to-top .ic{width:18px;height:18px}
+
+@media (max-width:720px){
+  .foot-grid{grid-template-columns:1fr;gap:34px}
+  .to-top{right:18px;bottom:18px}
+}
