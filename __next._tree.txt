@@ -2,5 +2,6 @@
 :HL["/portfolio/_next/static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/portfolio/_next/static/media/237858b39a32779d-s.p.2cyn07wtgehh0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/portfolio/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/portfolio/_next/static/chunks/1ddhc9f05ao99.css","style"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"owDH-isI92TXCfZpL3lA8","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"gL5CcZIP6GBwvCM2h1v_q","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
