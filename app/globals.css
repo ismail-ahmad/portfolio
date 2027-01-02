@@ -945,3 +945,4 @@ textarea.f-in{resize:vertical;min-height:120px}
 
 @media (max-width:1080px){.contact-grid{grid-template-columns:1fr;gap:52px}}
 @media (max-width:720px){.f-row{grid-template-columns:1fr}.form-card{padding:24px}}
+
