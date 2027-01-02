@@ -106,6 +106,8 @@
   --line: rgba(150, 165, 205, 0.15);
   --blob-op: 0.34;
   --grid-op: 0.5;
+
+  scroll-behavior: smooth;
 }
 ::selection{
   background-color: aqua;
