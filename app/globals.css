@@ -108,6 +108,10 @@
   --grid-op: 0.5;
 
   scroll-behavior: smooth;
+  scrollbar-color: var(--blue) var(--bg0);
+  --blue:    #4d7cfe;
+  --magenta: #ff3d8b;
+  --cyan:    #2fd4ff;
 }
 ::selection{
   background-color: aqua;
@@ -115,6 +119,28 @@
 }
 ::placeholder{
   color: var(--muted2);
+}
+::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg0);
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--blue), var(--magenta));
+  border: 3px solid var(--bg0);
+  border-radius: 8px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, var(--cyan), var(--magenta));
+}
+
+::-webkit-scrollbar-corner {
+  background: var(--bg0);
 }
 h1, h2, h3, h4, h5, h6{
   color: var(--heading-color);
